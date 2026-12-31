@@ -12,6 +12,6 @@ document.querySelectorAll('form').forEach(function(f){
    'Payment route: '+get('payment'),'Timeline: '+get('timeline'),'',''+get('message')];
   if(get('destination')) lines[7]='Destination: '+get('destination');
   var subject=kindLabel+' — '+get('product')+' — '+get('company');
-  window.location.href='mailto:khaled.chouat@scioumalb.tn?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+  window.location.href='mailto:contact@scioumalb.tn?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
  });
 });
